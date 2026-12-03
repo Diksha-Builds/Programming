@@ -17,7 +17,7 @@ class NumberX
     } 
 }
 
-class program44
+class program24
 {
     public static void main(String A[])
     {
