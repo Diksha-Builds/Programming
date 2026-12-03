@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-class program42
+class program22
 {
     public static void CheckDivisible(int iNo)
     {
