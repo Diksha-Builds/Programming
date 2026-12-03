@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-class program39
+class program19
 {
     public static void main(String A[])
     {

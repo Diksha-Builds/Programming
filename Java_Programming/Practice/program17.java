@@ -1,4 +1,4 @@
-class program37
+class program17
 {
     public static void main(String A[])
     {

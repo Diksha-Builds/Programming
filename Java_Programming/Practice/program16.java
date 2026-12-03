@@ -1,6 +1,6 @@
 import java.util.*;
 
-class program36
+class program16
 {
     public static void main(String A[])
     {

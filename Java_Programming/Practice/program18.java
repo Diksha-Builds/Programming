@@ -1,4 +1,4 @@
-class program38
+class program18
 {
     public static void main(String A[])
     {
