@@ -10,7 +10,7 @@ int Addition(int No1, int No2)
 
 int main()
 {
-    int Value1 = 10, Value2 = 11, Ret = 0;
+    int Value1 = 12, Value2 = 11, Ret = 0;
 
     Ret = Addition(Value1, Value2);
 
